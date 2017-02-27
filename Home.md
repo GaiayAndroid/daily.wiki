@@ -6,7 +6,7 @@
 
     给定一个数组，请通过冒泡排序分别由小到大和由大到小排列两次。
 
-[day05]()
+[day05](https://github.com/GaiayAndroid/daily/tree/master/day05%E8%8E%B7%E5%8F%96%E6%9C%80%E9%95%BF%E6%88%AA%E5%8F%96%E5%AD%97%E7%AC%A6%E4%B8%B2)
    
     每日一题 周五（2017-02-24）
     题目描述
