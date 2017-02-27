@@ -2,7 +2,25 @@
 
     用二分法查找数组中的某个数字
 
-[02](https://github.com/GaiayAndroid/daily/tree/master/day02%E5%86%92%E6%B3%A1%E6%8E%92%E5%BA%8F)
+[day02](https://github.com/GaiayAndroid/daily/tree/master/day02%E5%86%92%E6%B3%A1%E6%8E%92%E5%BA%8F)
 
     给定一个数组，请通过冒泡排序分别由小到大和由大到小排列两次。
+
+[day05]()
+   
+    每日一题 周五（2017-02-24）
+    题目描述
+    Given a string, find the length of the longest substring without repeating characters.
+    Examples:
+    Given "abcabcbb", the answer is "abc", which the length is 3.
+    Given "bbbbb", the answer is "b", with the length of 1.
+    Given "pwwkew", the answer is "wke", with the length of 3. Note that the answer must be a substring, "pwke" is a subsequence     and not a substring.
+    背景 
+    宋华一大早拿了一个题目去找涛哥帮忙。因为他的大学同学在同学群里发了一道 Google 面试题，他想找涛哥聊聊思路。
+    正文
+    涛哥看了看花花手中的题目，大概的意思是输入一个纯小写英文字母组成的字符串，输出该字符串的最长的没有重复字母的子串的长度。涛哥一直很满意花花的勤奋好学，所以    还是非常乐意跟花花分享算法方面的思路。
+    涛说 ：先不跟你撤犊子，你先想想。
+    花花：...
+
+  
 
