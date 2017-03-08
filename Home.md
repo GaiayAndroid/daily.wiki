@@ -25,7 +25,15 @@
   
    [出处来源](http://mp.weixin.qq.com/s?__biz=MzAwMDk1MTUyNw==&mid=2247484248&idx=1&sn=e93cab7d9d64e4f8b7540fc6b11bffd4&chksm=9ae056d0ad97dfc6575d666116fdaf6814e23df7e2d44b1e94b34f9496a509a12e7b5822b7be#rd)  
 
+[day06](https://github.com/GaiayAndroid/daily/tree/master/day06%20%E5%BF%AB%E9%80%9F%E6%8E%92%E5%BA%8F)
+
+    使用快速排序对一个数组进行排序
+
 [day07](https://github.com/GaiayAndroid/daily/tree/master/day07%E5%AD%97%E7%AC%A6%E4%B8%B2%E7%A7%BB%E4%BD%8D)  
 
       把一个给定一个字符串，字符串的大写字母放到字符串的后面，各个字符的相对位置不变，且不能申请额外的空间。给出你的算法，然后求出算法的时间复杂度。例如：
       OkhaoPingCeilXu 转换后 khaoingeiluOPCX
+
+[day11](https://github.com/GaiayAndroid/daily/tree/master/day11%20%E7%BA%A6%E6%9D%9F%E5%B8%83%E5%B1%80)
+
+    使用约束布局实现下面的布局
