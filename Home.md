@@ -37,3 +37,4 @@
 [day11](https://github.com/GaiayAndroid/daily/tree/master/day11%20%E7%BA%A6%E6%9D%9F%E5%B8%83%E5%B1%80)
 
     使用约束布局实现下面的布局
+![](https://github.com/GaiayAndroid/daily/blob/master/img/day11.png)
