@@ -39,7 +39,7 @@
 [day11](https://github.com/GaiayAndroid/daily/tree/master/day11%20%E7%BA%A6%E6%9D%9F%E5%B8%83%E5%B1%80)
 
     使用约束布局实现下面的布局
-![](https://github.com/GaiayAndroid/daily/blob/master/img/day11.png)  
+![](https://github.com/GaiayAndroid/daily/blob/master/day11%20%E7%BA%A6%E6%9D%9F%E5%B8%83%E5%B1%80/img/day11.png)  
 
 [day12](https://github.com/GaiayAndroid/daily/tree/master/day12%E8%82%A1%E7%A5%A8%E6%9C%80%E5%A4%A7%E6%94%B6%E7%9B%8A)  
 
