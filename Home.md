@@ -31,10 +31,18 @@
 
 [day07](https://github.com/GaiayAndroid/daily/tree/master/day07%E5%AD%97%E7%AC%A6%E4%B8%B2%E7%A7%BB%E4%BD%8D)  
 
-      把一个给定一个字符串，字符串的大写字母放到字符串的后面，各个字符的相对位置不变，且不能申请额外的空间。给出你的算法，然后求出算法的时间复杂度。例如：
+      把一个给定一个字符串，字符串的大写字母放到字符串的后面，  
+       各个字符的相对位置不变，且不能申请额外的空间。  
+       给出你的算法，然后求出算法的时间复杂度。例如：
       OkhaoPingCeilXu 转换后 khaoingeiluOPCX
 
 [day11](https://github.com/GaiayAndroid/daily/tree/master/day11%20%E7%BA%A6%E6%9D%9F%E5%B8%83%E5%B1%80)
 
     使用约束布局实现下面的布局
-![](https://github.com/GaiayAndroid/daily/blob/master/img/day11.png)
+![](https://github.com/GaiayAndroid/daily/blob/master/img/day11.png)  
+
+[day12](https://github.com/GaiayAndroid/daily/tree/master/day12%E8%82%A1%E7%A5%A8%E6%9C%80%E5%A4%A7%E6%94%B6%E7%9B%8A)  
+
+    每日一题 12 :假设有一支股票，在过去的一天里看到一组价格(单位;元)分别为[6,3,9,2,5,9,1,4,6]。  
+    根据这组数据计算出，什么时候买入，什么时候卖出收益最大？  
+    比如这题答案为下标为3(2元)买入，下标为5(9元)的时候卖出，收益最大
