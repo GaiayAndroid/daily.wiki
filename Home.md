@@ -36,7 +36,7 @@
        给出你的算法，然后求出算法的时间复杂度。例如：
       OkhaoPingCeilXu 转换后 khaoingeiluOPCX
 
-[day10]()
+[day10](https://github.com/GaiayAndroid/daily/tree/master/day10andorid%E5%8A%A8%E7%94%BB%E4%BA%86%E8%A7%A3)
 
     请简要总结一下目前android有哪几种动画；整理一下目前使用较好的第三方动画库，或推荐一个NB动画请简要总结一下目前android有哪几种动画；整理一下目前使用较好的第三方动画库，或推荐一个NB动画
 
