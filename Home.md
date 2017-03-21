@@ -55,6 +55,10 @@
 
     请实现小球从高空掉下，不断跳上跳下，直到停止的动画。
 
+[day20]
+
+    了解使用VectorDrawable 完成一个svg动画
+    
 [day21](https://github.com/GaiayAndroid/daily/tree/master/day21%20%E5%85%B1%E4%BA%AB%E5%85%83%E7%B4%A0%E5%8A%A8%E7%94%BB)
 
     点击搜索框进入新的Activity，并实现搜索框平缓的移动到顶部的动画效果
