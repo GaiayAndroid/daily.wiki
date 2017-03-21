@@ -55,7 +55,7 @@
 
     请实现小球从高空掉下，不断跳上跳下，直到停止的动画。
 
-[day20]
+[day20](https://github.com/GaiayAndroid/daily/tree/master/day20%20vectorDrawable)
 
     了解使用VectorDrawable 完成一个svg动画
     
