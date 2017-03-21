@@ -54,3 +54,8 @@
 [day15](https://github.com/GaiayAndroid/daily/tree/master/day15%E5%B0%8F%E7%90%83%E6%8E%89%E8%90%BD%E5%8A%A8%E7%94%BB%E5%AE%9E%E7%8E%B0)
 
     请实现小球从高空掉下，不断跳上跳下，直到停止的动画。
+
+[day21](https://github.com/GaiayAndroid/daily/tree/master/day21%20%E5%85%B1%E4%BA%AB%E5%85%83%E7%B4%A0%E5%8A%A8%E7%94%BB)
+
+    点击搜索框进入新的Activity，并实现搜索框平缓的移动到顶部的动画效果
+![](https://github.com/GaiayAndroid/daily/blob/master/day21%20%E5%85%B1%E4%BA%AB%E5%85%83%E7%B4%A0%E5%8A%A8%E7%94%BB/img/Day21.png)
