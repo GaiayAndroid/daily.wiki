@@ -64,7 +64,8 @@
     点击搜索框进入新的Activity，并实现搜索框平缓的移动到顶部的动画效果
 ![](https://github.com/GaiayAndroid/daily/blob/master/day21%20%E5%85%B1%E4%BA%AB%E5%85%83%E7%B4%A0%E5%8A%A8%E7%94%BB/img/Day21.png)
 
-[day22](https://github.com/GaiayAndroid/daily/tree/master/day22%E5%AD%97%E7%AC%A6%E4%B8%B2%E8%BF%98%E5%8E%9F%E6%88%90%E6%95%B0%E5%AD%97)
+[day22](https://github.com/GaiayAndroid/daily/tree/master/day22%E5%AD%97%E7%AC%A6%E4%B8%B2%E8%BF%98%E5%8E%9F%E6%88%90%E6%95%B0%E5%AD%97)  
+
     有一个系统，用来接收用户的输入的数字并转化成乱序的英文串，
     如：输入"1" 可能会得到"eon"或"one"或"noe"或"eno"
         输入"7" 可能会得到"seven"或"esnve"或...
