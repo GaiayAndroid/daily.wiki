@@ -45,6 +45,8 @@
     使用约束布局实现下面的布局
 ![](https://github.com/GaiayAndroid/daily/blob/master/day11%20%E7%BA%A6%E6%9D%9F%E5%B8%83%E5%B1%80/img/day11.png)  
 
+参考链接：https://toutiao.io/posts/fsd2u5/preview
+
 [day12](https://github.com/GaiayAndroid/daily/tree/master/day12%E8%82%A1%E7%A5%A8%E6%9C%80%E5%A4%A7%E6%94%B6%E7%9B%8A)  
 
     每日一题 12 :假设有一支股票，在过去的一天里看到一组价格(单位;元)分别为[6,3,9,2,5,9,1,4,6]。  
