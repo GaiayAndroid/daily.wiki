@@ -60,8 +60,8 @@
 [day17](https://github.com/GaiayAndroid/daily/tree/master/day17%20%E5%8F%8D%E5%B0%84Person%E7%B1%BB)  
       给你一个Person类。请用反射的形式:  
         1.打印出Person类中所有内容（包括：类名、属性、构造方法）  
-        2.打印出Person中所有方法（修饰符+返回值+方法名称+参数类型+抛出的异常）
-        3.构造出Person对象，调用set方法为name 和 age 赋值
+        2.打印出Person中所有方法（修饰符+返回值+方法名称+参数类型+抛出的异常）  
+        3.构造出Person对象，调用set方法为name 和 age 赋值  
         4.调用sayHello() 方法
 
 [day20](https://github.com/GaiayAndroid/daily/tree/master/day20%20vectorDrawable)
