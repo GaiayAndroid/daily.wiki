@@ -76,6 +76,6 @@
      2.时间复杂度尽可能小。
      如：你得到 "etohienngie"， 需要转化成 "819"或"918"或"189"...
 
-[day25]
+[day25](https://github.com/GaiayAndroid/daily/tree/master/day25%20rebound%E5%8A%A8%E7%94%BB%E4%BD%93%E9%AA%8C)
 
     给按钮添加Rebound点击效果
