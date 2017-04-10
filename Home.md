@@ -88,3 +88,7 @@
 [day25](https://github.com/GaiayAndroid/daily/tree/master/day25%20rebound%E5%8A%A8%E7%94%BB%E4%BD%93%E9%AA%8C)
 
     给按钮添加Rebound点击效果
+
+[day31](https://github.com/GaiayAndroid/daily/tree/master/day31%20SpringAnimation%20使用)
+
+    实现了rebound的效果，再来看看SpringAnimation的使用。与rebound同样，用SpringAnimation  实现，给按钮添加spring的动画效果。
