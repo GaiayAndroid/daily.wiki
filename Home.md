@@ -89,6 +89,12 @@
 
     给按钮添加Rebound点击效果
 
+[day27](https://github.com/GaiayAndroid/daily/tree/master/day01-30/day27%20NestedScroll%E4%BD%BF%E7%94%A8)
+
+    使用NestedScroll实现如下效果
+
+![](https://github.com/GaiayAndroid/daily/blob/master/day01-30/day27%20NestedScroll%E4%BD%BF%E7%94%A8/img/day27.gif)
+
 [day31](https://github.com/GaiayAndroid/daily/tree/master/day31-60/day31%20SpringAnimation%20使用)
 
     实现了rebound的效果，再来看看SpringAnimation的使用。与rebound同样，用SpringAnimation  实现，给按钮添加spring的动画效果。
